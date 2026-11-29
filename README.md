@@ -398,6 +398,7 @@ Community-created tools and repositories.
 - [Azure Virtual Network Capacity Planner](https://github.com/chunliu/vnet-capacity-planner)
 - [azure-az104](https://github.com/victorlane/azure-az104) - AZ-104 Azure Administrator study notes and hands-on Terraform examples, including a landing-zone reference architecture.
 - [AzureNamer - CAF compliant Azure resource name generator](https://azurenamingconventions.com/)
+- [BytePatterns certification-roadmap](https://github.com/bytepatterns/certification-roadmap) - Suggested Azure certification order, exam facts checked against Microsoft Learn, and curated study resources for 18 Microsoft exams including AZ-104 and AZ-305.
 - [Cloud Custodian](https://cloudcustodian.io/)
 - [Cloud Native Architecture Mapbook](https://github.com/PacktPublishing/The-Azure-Cloud-Native-Architecture-Mapbook)
 - [Cloud Net Draw](https://www.cloudnetdraw.com/)
