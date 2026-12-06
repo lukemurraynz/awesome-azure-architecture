@@ -413,6 +413,7 @@ Community-created tools and repositories.
 - [Microsoft Azure - Center for Internet Security](https://www.cisecurity.org/benchmark/azure/)
 - [Microsoft Portals](https://msportals.io/)
 - [Must Learn KQL - the series, the book, the merch store](https://github.com/rod-trent/MustLearnKQL)
+- [PolicyCortex](https://policycortex.com/) - Compliance and continuous ATO platform for Azure Commercial, Azure Government, and GCC High (NIST SP 800-53 and 800-171, CMMC), exporting offline-verifiable SHA3-256 evidence packages (Proof of State, Proof of Change, Proof of Agency).
 - [Public Cloud Comparison](https://comparecloud.in/)
 - [Service Bus Explorer](https://github.com/paolosalvatori/ServiceBusExplorer)
 - [Terraform](https://www.terraform.io/)
