@@ -383,6 +383,7 @@ Community-created tools and repositories.
 - [Azure Architecture](https://github.com/lukemurraynz/Azure-Architecture)
 - [Azure Architecture - Solution Requirement Consideration Checklist](https://luke.geek.nz/azure/azure-architecture-solution-requirement-consideration-checklist/)
 - [Azure Charts](https://azurecharts.com/)
+- [Azure Cloud Retail Pricing MCP](https://github.com/theluckystrike/azure-cloud-retail-pricing-mcp)
 - [Azure Composite SLA Estimator](https://slaestimator.aztoso.com/)
 - [Azure Digital Natives Checklist](https://azdnguide.com/)
 - [Azure Governance Made Simple](https://book.azgovernance.com/)
