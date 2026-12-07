@@ -397,6 +397,7 @@ Community-created tools and repositories.
 - [Azure Tenant Security Solution (AzTS)](https://github.com/azsk/AzTS-docs)
 - [Azure Virtual Network Capacity Planner](https://github.com/chunliu/vnet-capacity-planner)
 - [azure-az104](https://github.com/victorlane/azure-az104) - AZ-104 Azure Administrator study notes and hands-on Terraform examples, including a landing-zone reference architecture.
+- [azure-integration-platform](https://github.com/rozekszymon/azure-integration-platform) - Terraform modules for Azure integration platforms (Service Bus, Function Apps, Key Vault, API Management, Logic Apps) in shared, workload and application layers, with OIDC pipelines for GitHub Actions and Azure DevOps.
 - [AzureNamer - CAF compliant Azure resource name generator](https://azurenamingconventions.com/)
 - [Cloud Custodian](https://cloudcustodian.io/)
 - [Cloud Native Architecture Mapbook](https://github.com/PacktPublishing/The-Azure-Cloud-Native-Architecture-Mapbook)
