@@ -382,6 +382,7 @@ Community-created tools and repositories.
 - [AzTools](https://az.nitor.app/)
 - [Azure Architecture](https://github.com/lukemurraynz/Azure-Architecture)
 - [Azure Architecture - Solution Requirement Consideration Checklist](https://luke.geek.nz/azure/azure-architecture-solution-requirement-consideration-checklist/)
+- [Azure certification practice questions](https://github.com/nex-arc-learning/free-practice-questions/tree/main/azure) - 150 original practice questions for 15 Azure exams, including AZ-900, AZ-104 and AZ-305, with an explanation for every option (CC BY-NC 4.0).
 - [Azure Charts](https://azurecharts.com/)
 - [Azure Composite SLA Estimator](https://slaestimator.aztoso.com/)
 - [Azure Digital Natives Checklist](https://azdnguide.com/)
