@@ -409,6 +409,7 @@ Community-created tools and repositories.
 - [EntraOps](https://github.com/Cloud-Architekt/EntraOps)
 - [fairfax](https://github.com/intikhab49/fairfax) - Checks a GCC, GCC High, DoD or Azure Government plan against Microsoft's own feature availability tables, and finds commercial endpoints in code that belong to the wrong cloud.
 - [Farmer](https://compositionalit.github.io/farmer/) - F# DSL for repeatable Azure deployments that generates ARM templates.
+- [FDE Pathfinder](https://fdepathfinder.pages.dev/) - Open-source Forward Deployed Engineer curriculum and certification roadmaps covering Microsoft Azure AI Foundry (AI-103, AB-100, GH-300), multi-cloud AI, and IBM Qiskit Quantum Computing. ([Source](https://github.com/vircon7/pathfinder))
 - [GitHub Enterprise Server Backup On Azure](https://github.com/humanascode/GitHub-Enterprise-Server-Backup-Azure)
 - [Microsoft Azure - Center for Internet Security](https://www.cisecurity.org/benchmark/azure/)
 - [Microsoft Portals](https://msportals.io/)
