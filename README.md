@@ -384,6 +384,7 @@ Community-created tools and repositories.
 - [Azure Architecture - Solution Requirement Consideration Checklist](https://luke.geek.nz/azure/azure-architecture-solution-requirement-consideration-checklist/)
 - [Azure Charts](https://azurecharts.com/)
 - [Azure Composite SLA Estimator](https://slaestimator.aztoso.com/)
+- [Azure Cost Optimization Assessment](https://finopsbeacon.com/azure-cost-optimization-assessment)
 - [Azure Digital Natives Checklist](https://azdnguide.com/)
 - [Azure Governance Made Simple](https://book.azgovernance.com/)
 - [Azure IP Ranges](https://azureipranges.azurewebsites.net/)
