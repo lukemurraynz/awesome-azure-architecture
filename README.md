@@ -419,6 +419,7 @@ Community-created tools and repositories.
 - [The Azure Kubernetes Service Checklist](https://github.com/lgmorand/the-aks-checklist)
 - [Topaz - Local Azure environment emulation for development](https://github.com/TheCloudTheory/Topaz)
 - [Traffic Flow in Common Azure Networking Patterns](https://github.com/mattfeltonma/azure-networking-patterns)
+- [VPC Subnet Planner](https://jhooq.com/tools/vpc-subnet-planner/) - Browser-based planner for Azure VNet subnets: applies the five reserved addresses per subnet, checks the address space against ranges you already use before peering, and exports Azure CLI.
 - [What Broke Today](https://whatbroke.today) - AI-powered outage aggregator tracking 100+ cloud services (including Azure) with real-time Telegram alerts.
 
 ### Community Newsletter
