@@ -123,6 +123,7 @@ Official Microsoft Learn, articles, blogs, and resources.
 - [Deploy Azure landing zones](https://learn.microsoft.com/azure/architecture/landing-zones/landing-zone-deploy?WT.mc_id=AZ-MVP-5004796)
 - [Enterprise web app patterns](https://learn.microsoft.com/azure/architecture/web-apps/guides/enterprise-app-patterns/overview?WT.mc_id=AZ-MVP-5004796)
 - [Generative AI Operations for organizations with MLOps investments](https://learn.microsoft.com/azure/architecture/ai-ml/guide/genaiops-for-mlops?WT.mc_id=AZ-MVP-5004796)
+- [Mapping data flow transforms in Dataflow Gen2 (Microsoft Fabric)](https://learn.microsoft.com/fabric/data-factory/dataflow-gen2-mapping-data-flows-transforms?WT.mc_id=AZ-MVP-5004796)
 - [Microservices architecture style](https://learn.microsoft.com/azure/architecture/guide/architecture-styles/microservices?WT.mc_id=AZ-MVP-5004796)
 - [Microsoft AI Cloud Partner Program](https://learn.microsoft.com/partner-center/membership/mpn-overview?WT.mc_id=AZ-MVP-5004796)
 - [Microsoft Azure Bounty Program](https://www.microsoft.com/en-us/msrc/bounty-microsoft-azure?WT.mc_id=AZ-MVP-5004796&oneroute=true)
