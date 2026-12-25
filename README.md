@@ -394,6 +394,7 @@ Community-created tools and repositories.
 - [Azure Serverless Community Library](https://github.com/Azure/ServerlessLibrary)
 - [Azure Services Periodic Table](https://azureperiodic.data3.com/)
 - [Azure Speed](https://www.azurespeed.com/Azure/Latency)
+- [Azure SQL Database Pricing Calculator](https://sqlcloudlab.blogspot.com/p/azure-sql-database-pricing-calculator.html)
 - [Azure Tenant Security Solution (AzTS)](https://github.com/azsk/AzTS-docs)
 - [Azure Virtual Network Capacity Planner](https://github.com/chunliu/vnet-capacity-planner)
 - [azure-az104](https://github.com/victorlane/azure-az104) - AZ-104 Azure Administrator study notes and hands-on Terraform examples, including a landing-zone reference architecture.
