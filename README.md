@@ -383,7 +383,6 @@ Community-created tools and repositories.
 - [Azure Composite SLA Estimator](https://slaestimator.aztoso.com/)
 - [Azure Digital Natives Checklist](https://azdnguide.com/)
 - [Azure Governance Made Simple](https://book.azgovernance.com/)
-- [Azure IP Ranges](https://azureipranges.azurewebsites.net/)
 - [Azure Key Vault Explorer](https://github.com/cricketthomas/AzureKeyVaultExplorer)
 - [Azure Key Vault KSP](https://github.com/SECOTRON/azure-key-vault-key-storage-provider)
 - [Azure Landing Zone CIDR Planner](https://www.agenorit.com.au/tools/azure-cidr-planner) - Interactive IPv4 address space and hub-spoke subnet planner for Azure Landing Zones with 5-IP reservation and gateway/firewall sizing rules.
