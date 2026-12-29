@@ -30,6 +30,9 @@
    },
    {
      "pattern": "^https://azurefeeds\\.com/"
+   },
+   {
+     "pattern": "^https://www\\.agenorit\\.com\\.au/"
    }
       
   ],
