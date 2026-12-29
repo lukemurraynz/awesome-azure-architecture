@@ -24,6 +24,15 @@
     },
    {
      "pattern": "https://stackoverflow.com/questions/tagged/azure"
+   },
+   {
+     "pattern": "^https://aka\\.ms/nzplaybook"
+   },
+   {
+     "pattern": "^https://azurefeeds\\.com/"
+   },
+   {
+     "pattern": "^https://www\\.agenorit\\.com\\.au/"
    }
       
   ],
