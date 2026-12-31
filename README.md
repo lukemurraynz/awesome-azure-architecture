@@ -370,6 +370,7 @@ Community blogs and articles.
 
 Community-created tools and repositories.
 
+- [AppTrace for Cloud](https://github.com/keerthimath/apptrace-for-cloud) - Works out which resources in an Azure subscription an application uses, with the evidence for each one (tags, app settings, identities, network, deployments, code), and flags links between environments.
 - [Awesome Azure Local](https://github.com/schmittnieto/awesome-azure-local)
 - [Awesome Azure Virtual Desktop](https://github.com/schmittnieto/awesome-azure-virtual-desktop)
 - [AzADServicePrincipalInsights](https://aka.ms/AzADServicePrincipalInsights)
